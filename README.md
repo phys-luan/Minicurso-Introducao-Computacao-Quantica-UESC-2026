@@ -1,0 +1,1 @@
+# Minicurso-Introducao-Computacao-Quantica-UESC-2026
